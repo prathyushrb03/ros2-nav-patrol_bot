@@ -1,0 +1,37 @@
+[0.553s] Invoking command in '/mnt/data/projects/robot_taxi/build/robot_taxi': PYTHONPATH=/mnt/data/projects/robot_taxi/build/robot_taxi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /mnt/data/projects/robot_taxi/build/robot_taxi/build
+[0.748s] running develop
+[0.880s] Removing /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot-taxi.egg-link (link to .)
+[0.901s] Invoked command in '/mnt/data/projects/robot_taxi/build/robot_taxi' returned '0': PYTHONPATH=/mnt/data/projects/robot_taxi/build/robot_taxi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /mnt/data/projects/robot_taxi/build/robot_taxi/build
+[0.902s] Invoking command in '/mnt/data/projects/robot_taxi/src/robot_taxi': PYTHONPATH=/mnt/data/projects/robot_taxi/build/robot_taxi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_taxi build --build-base /mnt/data/projects/robot_taxi/build/robot_taxi/build install --record /mnt/data/projects/robot_taxi/build/robot_taxi/install.log --install-scripts $base/lib/robot_taxi --single-version-externally-managed install_data --force
+[1.083s] running egg_info
+[1.096s] writing ../../build/robot_taxi/robot_taxi.egg-info/PKG-INFO
+[1.096s] writing dependency_links to ../../build/robot_taxi/robot_taxi.egg-info/dependency_links.txt
+[1.096s] writing entry points to ../../build/robot_taxi/robot_taxi.egg-info/entry_points.txt
+[1.096s] writing requirements to ../../build/robot_taxi/robot_taxi.egg-info/requires.txt
+[1.096s] writing top-level names to ../../build/robot_taxi/robot_taxi.egg-info/top_level.txt
+[1.123s] reading manifest file '../../build/robot_taxi/robot_taxi.egg-info/SOURCES.txt'
+[1.123s] adding license file 'LICENSE'
+[1.123s] writing manifest file '../../build/robot_taxi/robot_taxi.egg-info/SOURCES.txt'
+[1.123s] running build
+[1.123s] running build_py
+[1.123s] creating /mnt/data/projects/robot_taxi/build/robot_taxi/build
+[1.123s] creating /mnt/data/projects/robot_taxi/build/robot_taxi/build/lib
+[1.123s] creating /mnt/data/projects/robot_taxi/build/robot_taxi/build/lib/robot_taxi
+[1.123s] copying robot_taxi/__init__.py -> /mnt/data/projects/robot_taxi/build/robot_taxi/build/lib/robot_taxi
+[1.123s] copying robot_taxi/patrol_bot.py -> /mnt/data/projects/robot_taxi/build/robot_taxi/build/lib/robot_taxi
+[1.123s] running install
+[1.127s] running install_lib
+[1.141s] creating /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot_taxi
+[1.141s] copying /mnt/data/projects/robot_taxi/build/robot_taxi/build/lib/robot_taxi/__init__.py -> /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot_taxi
+[1.141s] copying /mnt/data/projects/robot_taxi/build/robot_taxi/build/lib/robot_taxi/patrol_bot.py -> /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot_taxi
+[1.142s] byte-compiling /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot_taxi/__init__.py to __init__.cpython-312.pyc
+[1.142s] byte-compiling /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot_taxi/patrol_bot.py to patrol_bot.cpython-312.pyc
+[1.142s] running install_data
+[1.142s] copying resource/robot_taxi -> /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index/resource_index/packages
+[1.142s] copying package.xml -> /mnt/data/projects/robot_taxi/install/robot_taxi/share/robot_taxi
+[1.143s] running install_egg_info
+[1.157s] Copying ../../build/robot_taxi/robot_taxi.egg-info to /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot_taxi-0.0.0-py3.12.egg-info
+[1.157s] running install_scripts
+[1.239s] Installing patrol_bot script to /mnt/data/projects/robot_taxi/install/robot_taxi/lib/robot_taxi
+[1.240s] writing list of installed files to '/mnt/data/projects/robot_taxi/build/robot_taxi/install.log'
+[1.257s] Invoked command in '/mnt/data/projects/robot_taxi/src/robot_taxi' returned '0': PYTHONPATH=/mnt/data/projects/robot_taxi/build/robot_taxi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_taxi build --build-base /mnt/data/projects/robot_taxi/build/robot_taxi/build install --record /mnt/data/projects/robot_taxi/build/robot_taxi/install.log --install-scripts $base/lib/robot_taxi --single-version-externally-managed install_data --force

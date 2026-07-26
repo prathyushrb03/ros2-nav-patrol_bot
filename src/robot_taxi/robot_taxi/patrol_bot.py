@@ -1,8 +1,11 @@
 import math
 
 import rclpy
+import pdb
+
 from rclpy.node import Node
 from rclpy.action import ActionClient
+from geometry_msgs.msg import PoseStamped
 
 from nav2_msgs.action import NavigateToPose
 from action_msgs.msg import GoalStatus
@@ -18,11 +21,13 @@ class PatrolBot(Node):
             'navigate_to_pose'
         )
 
-    def create_goal(self, x, y, yaw):
+    def create_goal(self, x:float, y:float, yaw:float):
         '''Create a goal for the robot'''
 
         goal = NavigateToPose.Goal()
+        goal.pose = PoseStamped()
         goal.pose.header.frame_id = 'map'
+        goal.pose.header.stamp = self.get_clock().now().to_msg()
 
         goal.pose.pose.position.x = x
         goal.pose.pose.position.y = y
@@ -35,12 +40,22 @@ class PatrolBot(Node):
 
         return goal
 
-    def navigate_to(self,x,y,yaw):
-        goal = self.create_goal(x, y, yaw)
+    def done_navigate(self):
+        self.get_logger().info(f'Exectued')
 
+    def navigate_to(self,x:float,y:float,yaw:float):
+
+        pdb.set_trace()
+
+        goal = self.create_goal(x, y, yaw)
+        self.get_logger().info(f'Target -> x: {x}, y: {y}, yaw: {yaw}')
+        
         send_future = self.nav_client.send_goal_async(goal) #send_goal_async returns Future instance, should send robot to goal
-    
-        rclpy.spin_until_future_complete(self, send_future) # execute until future is complete  
+
+
+        send_future.add_done_callback(self.done_navigate)
+        #rclpy.spin_until_future_complete(self, send_future) # execute until future is complete  
+
 
 
     def run_patrol(self):
@@ -50,7 +65,7 @@ class PatrolBot(Node):
             (-1.69, 0.44, -1.86),
         ]
 
-        for number, (x,y, yaw) in enumerate(goals, start=1):
+        for number, (x, y, yaw) in enumerate(goals, start=1):
             self.get_logger().info(f'Goal # {number} out of {len(goals)}') # logs which goal is being executed
 
             self.navigate_to(x, y, yaw)
