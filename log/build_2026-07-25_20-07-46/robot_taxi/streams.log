@@ -1,0 +1,24 @@
+[0.801s] Invoking command in '/mnt/data/projects/robot_taxi/build/robot_taxi': PYTHONPATH=/mnt/data/projects/robot_taxi/build/robot_taxi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/data/projects/robot_taxi/build/robot_taxi/build --no-deps symlink_data
+[0.999s] running develop
+[1.121s] running egg_info
+[1.121s] creating robot_taxi.egg-info
+[1.134s] writing robot_taxi.egg-info/PKG-INFO
+[1.134s] writing dependency_links to robot_taxi.egg-info/dependency_links.txt
+[1.134s] writing entry points to robot_taxi.egg-info/entry_points.txt
+[1.134s] writing requirements to robot_taxi.egg-info/requires.txt
+[1.134s] writing top-level names to robot_taxi.egg-info/top_level.txt
+[1.134s] writing manifest file 'robot_taxi.egg-info/SOURCES.txt'
+[1.159s] reading manifest file 'robot_taxi.egg-info/SOURCES.txt'
+[1.159s] writing manifest file 'robot_taxi.egg-info/SOURCES.txt'
+[1.173s] running build_ext
+[1.173s] Creating /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot-taxi.egg-link (link to .)
+[1.174s] Installing patrol_bot script to /mnt/data/projects/robot_taxi/install/robot_taxi/lib/robot_taxi
+[1.174s] 
+[1.174s] Installed /mnt/data/projects/robot_taxi/build/robot_taxi
+[1.174s] running symlink_data
+[1.174s] creating /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index
+[1.174s] creating /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index/resource_index
+[1.174s] creating /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index/resource_index/packages
+[1.174s] symbolically linking /mnt/data/projects/robot_taxi/build/robot_taxi/resource/robot_taxi -> /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index/resource_index/packages
+[1.174s] symbolically linking /mnt/data/projects/robot_taxi/build/robot_taxi/package.xml -> /mnt/data/projects/robot_taxi/install/robot_taxi/share/robot_taxi
+[1.194s] Invoked command in '/mnt/data/projects/robot_taxi/build/robot_taxi' returned '0': PYTHONPATH=/mnt/data/projects/robot_taxi/build/robot_taxi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/data/projects/robot_taxi/build/robot_taxi/build --no-deps symlink_data

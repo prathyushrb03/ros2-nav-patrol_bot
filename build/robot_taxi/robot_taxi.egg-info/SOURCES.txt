@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+resource/robot_taxi
+robot_taxi/__init__.py
+robot_taxi/patrol_bot.py
+robot_taxi.egg-info/PKG-INFO
+robot_taxi.egg-info/SOURCES.txt
+robot_taxi.egg-info/dependency_links.txt
+robot_taxi.egg-info/entry_points.txt
+robot_taxi.egg-info/requires.txt
+robot_taxi.egg-info/top_level.txt
+robot_taxi.egg-info/zip-safe

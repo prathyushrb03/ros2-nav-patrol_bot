@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating robot_taxi.egg-info
+writing robot_taxi.egg-info/PKG-INFO
+writing dependency_links to robot_taxi.egg-info/dependency_links.txt
+writing entry points to robot_taxi.egg-info/entry_points.txt
+writing requirements to robot_taxi.egg-info/requires.txt
+writing top-level names to robot_taxi.egg-info/top_level.txt
+writing manifest file 'robot_taxi.egg-info/SOURCES.txt'
+reading manifest file 'robot_taxi.egg-info/SOURCES.txt'
+writing manifest file 'robot_taxi.egg-info/SOURCES.txt'
+running build_ext
+Creating /mnt/data/projects/robot_taxi/install/robot_taxi/lib/python3.12/site-packages/robot-taxi.egg-link (link to .)
+Installing patrol_bot script to /mnt/data/projects/robot_taxi/install/robot_taxi/lib/robot_taxi
+
+Installed /mnt/data/projects/robot_taxi/build/robot_taxi
+running symlink_data
+creating /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index
+creating /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index/resource_index
+creating /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index/resource_index/packages
+symbolically linking /mnt/data/projects/robot_taxi/build/robot_taxi/resource/robot_taxi -> /mnt/data/projects/robot_taxi/install/robot_taxi/share/ament_index/resource_index/packages
+symbolically linking /mnt/data/projects/robot_taxi/build/robot_taxi/package.xml -> /mnt/data/projects/robot_taxi/install/robot_taxi/share/robot_taxi

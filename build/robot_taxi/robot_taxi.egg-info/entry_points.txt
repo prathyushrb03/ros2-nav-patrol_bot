@@ -1,0 +1,2 @@
+[console_scripts]
+patrol_bot = robot_taxi.patrol_bot:main
