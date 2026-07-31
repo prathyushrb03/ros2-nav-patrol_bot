@@ -1,7 +1,6 @@
 import math
 
 import rclpy
-import pdb
 
 from rclpy.node import Node
 from rclpy.action import ActionClient
@@ -29,14 +28,14 @@ class PatrolBot(Node):
         goal.pose.header.frame_id = 'map'
         goal.pose.header.stamp = self.get_clock().now().to_msg()
 
-        goal.pose.pose.position.x = x
-        goal.pose.pose.position.y = y
-        goal.pose.pose.position.z = 0
+        goal.pose.pose.position.x = float(x)
+        goal.pose.pose.position.y = float(y)
+        goal.pose.pose.position.z = float(0.0)
 
-        goal.pose.pose.orientation.w = math.cos(yaw / 2.0) 
-        goal.pose.pose.orientation.x = 0
-        goal.pose.pose.orientation.y = 0
-        goal.pose.pose.orientation.z = math.sin(yaw / 2.0) 
+        goal.pose.pose.orientation.w = float(math.cos(yaw / 2.0))
+        goal.pose.pose.orientation.x = float(0.0)
+        goal.pose.pose.orientation.y = float(0.0)
+        goal.pose.pose.orientation.z = float(math.sin(yaw / 2.0))
 
         return goal
 
@@ -44,18 +43,36 @@ class PatrolBot(Node):
         self.get_logger().info(f'Exectued')
 
     def navigate_to(self,x:float,y:float,yaw:float):
-
-        pdb.set_trace()
-
         goal = self.create_goal(x, y, yaw)
         self.get_logger().info(f'Target -> x: {x}, y: {y}, yaw: {yaw}')
+
+        #Check if nav2 server is working
+        if not self.nav_client.wait_for_server(timeout_sec=5.0):
+            self.get_logger().error('navigate_to_pose action server is not available')
+            return
+
+        self.get_logger().info('Sending goal...')
         
-        send_future = self.nav_client.send_goal_async(goal) #send_goal_async returns Future instance, should send robot to goal
+        send_future = self.nav_client.send_goal_async(goal) # future reply to the request to start the goal
+        rclpy.spin_until_future_complete(self, send_future)
 
+        goal_handle = send_future.result() # contains ClientGoalHandle of the goal, says whether the future is completed -> ie if nav2 accapcted it or not
 
-        send_future.add_done_callback(self.done_navigate)
-        #rclpy.spin_until_future_complete(self, send_future) # execute until future is complete  
+        self.get_logger().info(f'{type(self.nav_client)}')
+        self.get_logger().info(f'{type(send_future.result())}')
+        
+        # Check if the goal is received by spin_until_future_complete
+        if send_future.done():
+            self.get_logger().info(f'Goal Accapected, Result: {goal_handle}')
+        if not send_future.done():
+            self.get_logger().error(f'Goal Rejected, Result: {goal_handle}')
 
+        result_future = goal_handle.get_result_async() # asks goal_handle "tell me the final result for the goal" (as it contains the identity of the goal)
+        rclpy.spin_until_future_complete(self, result_future) # result_future is done when Nav2 reaches a termianl state (hopefully reaching the goal)
+
+        if result_future.result().status == GoalStatus.STATUS_SUCCEEDED:
+            print("Reached goal")
+        
 
 
     def run_patrol(self):
